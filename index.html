@@ -25,13 +25,13 @@
   .gruppe{position:relative;border:3px solid #F2C14E;border-radius:18px;background:#17191E;overflow:hidden}
   .gruppe .titel{font-family:"Tektur",system-ui,sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:.2em;text-indent:.2em;color:#F2C14E;font-size:clamp(1rem,5vw,1.5rem);padding:20px 0 4px}
   .gruppe img{display:block;width:100%;height:auto}
-  .aufbau{position:absolute;top:auto;bottom:16%;left:-12%;right:-12%;transform:rotate(-12deg);background:#F2C14E;color:#17191E;font-family:"Tektur",system-ui,sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:.35em;text-indent:.35em;font-size:clamp(1rem,5vw,1.45rem);padding:8px 0;box-shadow:0 4px 14px rgba(0,0,0,.45)}
+  .aufbau{position:absolute;left:0;bottom:2%;width:100%;height:auto;aspect-ratio:1000/300;overflow:visible;filter:drop-shadow(0 4px 8px rgba(0,0,0,.45))}
   .logo{display:block;width:min(60vw,230px);height:auto;margin:34px auto 0}
 </style>
 </head>
 <body>
 <main>
-  <div class="gruppe"><div class="titel">Mathetrainer</div><img src="/mathetrainer/app/figuren/gruppe.webp" alt="Vektor, Zack, Elli und Prisma"><div class="aufbau">Im Aufbau</div></div>
+  <div class="gruppe"><div class="titel">Mathetrainer</div><img src="/mathetrainer/app/figuren/gruppe.webp" alt="Vektor, Zack, Elli und Prisma"><svg class="aufbau" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-label="Im Aufbau" role="img"><g transform="rotate(-12 500 150)"><rect x="-200" y="100" width="1400" height="100" fill="#F2C14E"/><text x="500" y="168" text-anchor="middle" fill="#17191E" font-family="Tektur, system-ui, sans-serif" font-weight="500" font-size="54" letter-spacing="18">IM AUFBAU</text></g></svg></div>
   <img class="logo" src="logo-schriftzug.svg" alt="Vargvik">
 </main>
 </body>
